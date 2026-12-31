@@ -1,0 +1,6 @@
+{
+  "name": "LearnLens",
+  "description": "Accessible study workspace helping first-generation Indian college students master English technical course material with simplified notes, Tamil and Malayalam translations, audio narration, mind maps, and quizzes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
